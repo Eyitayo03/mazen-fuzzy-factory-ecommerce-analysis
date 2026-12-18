@@ -1,5 +1,3 @@
-# mazen-fuzzy-factory-ecommerce-analysis
-End-to-end e-commerce sales, traffic, and refund analysis using SQL Server and Power BI (March 2012 – March 2015).
 # Maven Fuzzy Factory — E-Commerce Sales, Traffic & Refund Analysis
 
 End-to-end analysis of **472,871 website sessions** and **32,313 unique orders** (March 2012 – March 2015) using **SQL Server (SSMS)** and **Power BI**.
