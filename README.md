@@ -7,7 +7,7 @@ End-to-end analysis of **472,871 website sessions** and **32,313 unique orders**
 
 ## Video Walkthrough & Dashboard Download
 - [Download the Power BI file (.pbix)](https://drive.google.com/file/d/1A4gg4JWyRGo73n3O_MUVQxuMpdvyBsc0/view?usp=sharing)
-- [Watch the dashboard demonstration](https://drive.google.com/file/d/1mpEDZDQrR01MFrEd29458M_FW5trGA8A/view?usp=drive_link)
+- [Watch the dashboard demonstration](https://drive.google.com/file/d/1mpEDZDQrR01MFrEd29458M_FW5trGA8A/view?usp=sharing)
 
 ## Headline KPIs
 | Metric | Value |
