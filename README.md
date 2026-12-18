@@ -2,9 +2,11 @@
 
 End-to-end analysis of **472,871 website sessions** and **32,313 unique orders** (March 2012 – March 2015) using **SQL Server (SSMS)** and **Power BI**.
 
-![Maven Fuzzy Factory Power BI Dashboard](https://drive.google.com/file/d/1A4gg4JWyRGo73n3O_MUVQxuMpdvyBsc0/view?usp=drive_link)
+![Maven Fuzzy Factory Power BI Dashboard](<img width="3075" height="1763" alt="maven_fuzzy_factory PDF_page-0001 (1)" src="https://github.com/user-attachments/assets/f677b4ae-cfb4-4a2c-951e-6d086092e9c6" />)
 
-## Video Walkthrough
+
+## Video Walkthrough & Dashboard Download
+- [Download the Power BI file (.pbix)](https://drive.google.com/file/d/1A4gg4JWyRGo73n3O_MUVQxuMpdvyBsc0/view?usp=sharing)
 - [Watch the dashboard demonstration](https://drive.google.com/file/d/1mpEDZDQrR01MFrEd29458M_FW5trGA8A/view?usp=drive_link)
 
 ## Headline KPIs
